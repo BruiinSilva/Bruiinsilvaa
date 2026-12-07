@@ -312,45 +312,6 @@
       .copy-btn.is-copied .copy-msg { display: none; }
       .copy-btn.is-copied .copied-msg { display: inline; }
 
-      /* ---------- o que mudou ---------- */
-      .changes {
-        margin-top: 40px;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 24px;
-        padding: 24px 22px 10px;
-        text-align: left;
-      }
-      .changes h2 {
-        margin: 0 0 4px;
-        font-family: "Sora", sans-serif;
-        font-size: 19px; font-weight: 700;
-      }
-      .changes .changes-sub { margin: 0 0 14px; color: var(--muted); font-size: 14px; font-weight: 500; }
-      .changes ul { list-style: none; margin: 0; padding: 0; }
-      .changes li {
-        display: flex; gap: 12px;
-        padding: 11px 0;
-        border-top: 1px solid var(--border);
-        font-size: 14.5px; color: var(--muted); font-weight: 500;
-      }
-      .changes li:first-of-type { border-top: 0; }
-      .changes li strong { color: var(--text); font-weight: 800; }
-      .check {
-        flex: none; width: 22px; height: 22px; margin-top: 1px;
-        border-radius: 7px; display: grid; place-items: center;
-        background: rgba(34,197,94,.14); color: #22c55e;
-      }
-      .check svg { width: 13px; height: 13px; }
-      .original-link {
-        display: inline-flex; align-items: center; gap: 6px;
-        margin: 6px 0 14px; padding: 8px 2px; min-height: 36px;
-        font-size: 14px; font-weight: 800; color: var(--accent);
-        text-decoration: none;
-      }
-      .original-link:hover { text-decoration: underline; }
-      .original-link svg { width: 14px; height: 14px; }
-
       /* ---------- rodapé ---------- */
       footer {
         margin-top: 34px; text-align: center;
@@ -497,37 +458,6 @@
           <span class="copied-msg">E-mail copiado!</span>
         </button>
       </div>
-
-      <section class="changes" aria-labelledby="changesTitle">
-        <h2 id="changesTitle">O que mudou nesta versão</h2>
-        <p class="changes-sub">Avatar padronizado com a aparência do Bruno — mesmos links, mesma pessoa:</p>
-        <ul>
-          <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <span><strong>Avatar padronizado.</strong> Saiu o avatar em estilo Pixar e entrou o mesmo avatar 3D que o Bruno aprovou — cabelo cacheado com degradê, barba, camiseta preta da Lacoste, correntinha de cruz e as tatuagens no braço. É a aparência dele, igual em todo lugar.</span>
-          </li>
-          <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <span><strong>Avatar que se mexe.</strong> No computador, ele inclina em 3D seguindo o mouse — e os selos “Front End” e “Suporte de TI” flutuam ao redor dele.</span>
-          </li>
-          <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <span><strong>Avatar combina com o tema.</strong> O avatar tem versão de fundo claro e de fundo escuro: ele troca junto com o tema da página, sem perder o padrão.</span>
-          </li>
-          <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <span><strong>Texto atualizado.</strong> Saiu o “iniciante” de 2022: a animação agora mostra Técnico de Suporte de TI, PDV/self-checkout e Front End.</span>
-          </li>
-          <li>
-            <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
-            <span><strong>Cores e temas mantidos.</strong> Cada rede mantém sua cor no hover, com tema claro e escuro seguindo o sistema e botão para copiar o e-mail.</span>
-          </li>
-        </ul>
-        <a class="original-link" href="https://bruiinsilva.github.io/Bruiinsilvaa/" target="_blank" rel="noopener noreferrer">
-          Comparar com a versão original
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
-        </a>
-      </section>
 
       <footer>
         <p><span id="year">2026</span> © <a href="https://www.instagram.com/bruniingomes/?hl=en" target="_blank" rel="noopener noreferrer">Bruno C. Gomes</a> · Brasília/DF</p>
